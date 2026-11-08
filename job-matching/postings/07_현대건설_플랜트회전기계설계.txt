@@ -1,0 +1,18 @@
+# 공고 원문 키워드 (잡코리아 50321735, 계약직, 본문 미기재 -> 제목 기준)
+플랜트
+회전 기계설계
+회전기계
+제철소
+전기로
+영어
+# 직무 통상 키워드
+Datasheet
+Vendor Document
+장비선정
+Rotating Equipment
+펌프
+API 610
+TBE
+EPC
+기계설계
+Specification
